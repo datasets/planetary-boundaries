@@ -201,7 +201,7 @@
       "resourceName": "control-variables",
       "specType": "plot",
       "spec": {
-        "height": 420,
+        "height": 380,
         "marginLeft": 190,
         "x": {
           "grid": true,
@@ -225,6 +225,10 @@
               {
                 "field": "assessment",
                 "eq": "PHC 2026"
+              },
+              {
+                "field": "pressure_vs_boundary",
+                "notNull": true
               },
               {
                 "field": "pressure_vs_boundary",
