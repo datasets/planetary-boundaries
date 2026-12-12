@@ -1,0 +1,30 @@
+process,control_variable,short_name,unit,assessment,current_value,current_low,current_high,reference_value,boundary_value,high_risk_value,worse_when,status,pressure_vs_boundary,proposed
+Climate Change,Atmospheric CO2 concentration,CO2 concentration,ppm,PHC 2026,426,426.0,426.0,280,350,450,higher,zone of increasing risk,2.09,false
+Climate Change,Atmospheric CO2 concentration,CO2 concentration,ppm,Richardson et al. 2023,417,417.0,417.0,280,350,450,higher,zone of increasing risk,1.96,false
+Climate Change,Total anthropogenic radiative forcing at top of atmosphere,Radiative forcing,W/m2,PHC 2026,3.10,3.1,3.1,0,1,1.5,higher,high-risk zone,3.1,false
+Climate Change,Total anthropogenic radiative forcing at top of atmosphere,Radiative forcing,W/m2,Richardson et al. 2023,2.91,2.91,2.91,0,1,1.5,higher,high-risk zone,2.91,false
+Change in Biosphere Integrity,Genetic diversity: extinctions per million species-years,Extinction rate,E/MSY,PHC 2026,100-1000,100.0,1000.0,1,<10,100,higher,high-risk zone,11.0,false
+Change in Biosphere Integrity,Genetic diversity: extinctions per million species-years,Extinction rate,E/MSY,Richardson et al. 2023,>100,100.0,,1,<10,100,higher,high-risk zone,11.0,false
+Change in Biosphere Integrity,Functional integrity: energy removed from ecosystems (HANPP as % of pre-industrial NPP),Energy taken from ecosystems,%,PHC 2026,21-30,21.0,30.0,0,<10,20,higher,high-risk zone,2.1,false
+Change in Biosphere Integrity,Functional integrity: energy removed from ecosystems (HANPP as % of pre-industrial NPP),Energy taken from ecosystems,%,Richardson et al. 2023,30,30.0,30.0,1.9,<10,20,higher,high-risk zone,3.47,false
+Land System Change,Area of forested land as % of original forest cover,Forest cover,%,PHC 2026,64,64.0,64.0,100,78,54,lower,zone of increasing risk,1.64,false
+Land System Change,Area of forested land as % of original forest cover,Forest cover,%,Richardson et al. 2023,60,60.0,60.0,100,75,54,lower,zone of increasing risk,1.6,false
+Freshwater Change,Blue water: human-induced disturbance of river discharge,River flows (blue water),%,PHC 2026,22.6,22.6,22.6,10.3,12.9,50.0,higher,zone of increasing risk,4.73,false
+Freshwater Change,Blue water: human-induced disturbance of river discharge,River flows (blue water),%,Richardson et al. 2023,18.2,18.2,18.2,9.4,10.2,50.0,higher,zone of increasing risk,11.0,false
+Freshwater Change,Green water: human-induced disturbance of soil moisture,Soil moisture (green water),%,PHC 2026,22.0,22.0,22.0,9.8,12.4,50.0,higher,zone of increasing risk,4.69,false
+Freshwater Change,Green water: human-induced disturbance of soil moisture,Soil moisture (green water),%,Richardson et al. 2023,15.8,15.8,15.8,9.8,11.1,50.0,higher,zone of increasing risk,4.62,false
+Modification of Biogeochemical Flows,Global: phosphorus flow from freshwater systems into the ocean,Phosphorus to the ocean,Tg P/year,PHC 2026,4.4,4.4,4.4,0,11,100,higher,safe operating space,0.4,false
+Modification of Biogeochemical Flows,Global: phosphorus flow from freshwater systems into the ocean,Phosphorus to the ocean,Tg P/year,Richardson et al. 2023,22.6,22.6,22.6,0,11,100,higher,zone of increasing risk,2.05,false
+Modification of Biogeochemical Flows,Regional: application of mined phosphorus to cropland,Phosphorus on cropland,Tg P/year,PHC 2026,18.2,18.2,18.2,0,6.2,11.2,higher,high-risk zone,2.94,false
+Modification of Biogeochemical Flows,Regional: application of mined phosphorus to cropland,Phosphorus on cropland,Tg P/year,Richardson et al. 2023,17.5,17.5,17.5,0,6.2,11.2,higher,high-risk zone,2.82,false
+Modification of Biogeochemical Flows,Intentional nitrogen fixation in agriculture,Nitrogen fixation,Tg N/year,PHC 2026,165,165.0,165.0,0,62,82,higher,high-risk zone,2.66,false
+Modification of Biogeochemical Flows,Intentional nitrogen fixation in agriculture,Nitrogen fixation,Tg N/year,Richardson et al. 2023,190,190.0,190.0,0,62,82,higher,high-risk zone,3.06,false
+Ocean Acidification,Global mean saturation state of aragonite in surface seawater,Ocean acidification,omega,PHC 2026,2.85,2.85,2.85,3.57,2.86,2.50,lower,zone of increasing risk,1.01,false
+Ocean Acidification,Global mean saturation state of aragonite in surface seawater,Ocean acidification,omega,Richardson et al. 2023,2.81,2.81,2.81,3.44,2.75,2.41,lower,safe operating space,0.91,false
+Increase in Atmospheric Aerosol Loading,Interhemispheric difference in aerosol optical depth,Aerosols (global),AOD,PHC 2026,0.07,0.07,0.07,0.04,0.1,0.25,higher,safe operating space,0.5,false
+Increase in Atmospheric Aerosol Loading,Interhemispheric difference in aerosol optical depth,Aerosols (global),AOD,Richardson et al. 2023,0.076,0.076,0.076,0.03,0.1,0.25,higher,safe operating space,0.66,false
+Stratospheric Ozone Depletion,Stratospheric ozone concentration (global average),Ozone layer,DU,PHC 2026,285.7,285.7,285.7,292,277,263,lower,safe operating space,0.42,false
+Stratospheric Ozone Depletion,Stratospheric ozone concentration (global average),Ozone layer,DU,Richardson et al. 2023,284.6,284.6,284.6,290,276,261,lower,safe operating space,0.39,false
+Introduction of Novel Entities,Percentage of synthetic chemicals released without adequate safety testing,Untested synthetic chemicals,%,PHC 2026,>0,0.0,,0,0,,higher,beyond boundary (no high-risk value),,false
+Introduction of Novel Entities,Percentage of synthetic chemicals released without adequate safety testing,Untested synthetic chemicals,%,Richardson et al. 2023,>0,0.0,,0,0,,higher,beyond boundary (no high-risk value),,false
+Increase in Atmospheric Aerosol Loading,Regional: aerosol optical depth over South Asia,Aerosols over South Asia,AOD,PHC 2026,0.32,0.32,0.32,,0.25,0.5,higher,zone of increasing risk,,true

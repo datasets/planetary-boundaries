@@ -1,0 +1,108 @@
+HEALTH OF THE PLANET         DIAGNOSING EARTH           IMPACTS & RISKS        SPOTLIGHTS        INFO SHEETS      SOLUTIONS & OUTLOOK         TABLES & REFS
+
+
+
+
+                     Asia, where high aerosol loading can disrupt mon-                          Earth-system resilience. This includes the
+                     soon rainfall even though the global boundary                              dependence of climate stability on functioning
+                     remains within the Safe Operating Space.                                   land, freshwater, ocean and biosphere systems,
+                                                                                                as well as links among nutrient pollution, deox-
+                   ·	A stronger Earth-system perspective: The                                  ygenation, atmospheric circulation and ecosys-
+                      report places greater emphasis on how the                                 tem functioning.
+                      Planetary Boundaries interact and jointly shape
+
+
+
+
+    Planetary
+                                                 What is new in 2026?                                                 Assessment implication
+    Boundary
+
+                      · Updated control-variable data: CO2 concentration is 426 ppm and
+                          radiative forcing is +3.10 W/m2.
+ Climate                                                                                                Both control variables remain beyond their
+                      · New supporting data: A CERES time series shows Earth’s energy
+ Change                                                                                                 ­respective Planetary Boundaries.
+                         i­mbalance from March 2000 to January 2026; the CO2 emissions map
+                          now has a resolution of 0.1° instead of 1.0°.
+
+                      · Additional data sources: Several HANPP estimates are now shown, giv-
+ Change in                                                                                              The broader evidence base does not change the
+                         ing a range of 21–30%; all place functional integrity in the High-Risk Zone.
+ Biosphere                                                                                              risk classification. The IPBES and marine indicators
+                      · Future development: Selected IPBES indicators and approaches for
+ Integrity                                                                                              are not yet part of the formal assessment.
+                         including marine biosphere integrity are presented.
+
+                      · No new control-variable data: The satellite forest-cover data still
+                         extend to 2022.
+                      · Improved classification and data use: Mixed potential forest is
+                                                                                                        The methodology, current value and global thresh-
+                         now divided more accurately into boreal and temperate forest using
+                                                                                                        old have been revised, but the boundary remains
+ Land System             temperature data. Two previously omitted ESA forest-cover classes
+                                                                                                        transgressed. The improved numerical status re-
+ Change                  are also included, increasing the estimated current forest cover from
+                                                                                                        flects the corrected calculation and more complete
+                         approximately 59% to 64%.
+                                                                                                        use of existing data, not actual forest recovery.
+                      · Corrected global boundary: Double counting in the aggregation of
+                         biome thresholds has been removed, changing the global boundary
+                         from 75% to 78%.
+
+                      · Updated publication basis: The same 1901–2019 analysis and values
+                                                                                                        Both control variables remain beyond their respec-
+                         of 22.6% for blue water and 22.0% for green water are now based on
+ Freshwater                                                                                             tive Planetary Boundaries. The evidence base is
+                         the published Virkki et al. (2026) study and data release.
+ Change                                                                                                 more traceable, but the data period and formal
+                      · New discussion: Operationalization, impact assessment, regional
+                                                                                                        assessment are unchanged.
+                         validation and moisture recycling are addressed.
+
+                      · No new control-variable data: Current values remain 165 Tg N/yr and
+ Modification of         18.2 Tg P/yr.                                                                  Both nutrient boundaries remain strongly trans-
+ Biogeochemical       · Refined analysis: The nitrogen Zone of Increasing Risk map has been            gressed. The spatial analysis has improved, but the
+ Flows                   recalculated using nitrogen surplus; new research topics include               formal global assessment is unchanged.
+                         ­ammonia fuel, phosphorus assessment and freshwater deoxygenation.
+
+                      · Additional data sources: CMEMS-LSCE-FFNN, ETHZ OceanSODA and
+                         JMA-MLR are now shown alongside UExP-FNN-U.                                    The additional products strengthen the evidence
+ Ocean
+                      · Updated synthesis: All four products extend through 2024; new maps             base. The boundary remains transgressed, with a
+ Acidification
+                         compare 1750 and 2024, and the discussion considers broader Ocean              current value of approximately 2.85.
+                         Integrity indicators.
+
+  Increase in
+                      · New regional assessment: South Asian AOD is approximately 0.32,                The global boundary remains within the Safe Oper-
+  Atmospher-
+                         exceeding the proposed regional boundary of 0.25; a new figure shows           ating Space, while the proposed regional boundary
+  ic Aerosol
+                         global AOD.                                                                    for South Asia is transgressed.
+ ­Loading
+
+                      · No new control-variable data: The series still ends in 2022, with a
+ ­Stratospheric          current value of 285.7 DU.                                                     The boundary remains within the Safe Operating
+  Ozone               · Expanded discussion: New material addresses Southern Hemisphere                Space. The control variable and formal assessment
+ ­Depletion              trends, vertical ozone structure and emerging risks such as space-­            are unchanged.
+                         debris re-entry.
+
+                      · Updated supporting data: Antibiotic-production data have been                  The boundary remains transgressed. The new
+ Introduction of         ­replaced by antimicrobial resistance data and a new graph.                    dataset provides supporting evidence but does not
+ Novel Entities       · Methodological development: The chapter discusses a more                       constitute a numerical update of the formal control
+                          ­actionable future control variable.                                          variable.
+
+
+
+
+  TABLE 1.1: Boundary-by-boundary: What’s new in the 2026 information sheets. The table distinguishes updates to control-variable data from additional
+datasets, methodological changes and expanded scientific discussion. The middle column identifies what has changed in each information sheet, inclu-
+ding whether new data, additional data sources, methodological revisions or expanded scientific discussions have been introduced. The final column
+clarifies whether these changes affect the formal boundary definition, current control-variable value or risk classification.
+
+
+
+
+PBSCIENCE | PLANETARY HEALTH CHECK 2026                                                                                                                   21
+

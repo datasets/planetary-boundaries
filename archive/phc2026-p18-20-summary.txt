@@ -1,0 +1,170 @@
+THE NINE PLANETARY BOUNDARIES
+
+
+
+
+1.3           The Nine Planetary Boundaries
+
+Nine processes have been scientifically identified as key         called “control variables”. The colors (green for “within the
+in regulating the stability, resilience, and life-support func-   Safe Operating Space”, yellow for “Zone of Increasing Risk”,
+tions of the Earth system; these are known as the Planetary       and red for “High Risk Zone”) refer to the state of boundary
+Boundaries (PBs) processes. To describe the state of these        transgression; SEE ● FIG. 4. To date, the PBs framework uses
+9 processes, PBs assessments use representative variables,        1–2 control variables per PB (SEE ● TABLES IN CH. 7).
+
+
+
+                                         1 Climate Change
+                                         	The alteration of Earth’s radiative balance, for example by accumulating green-
+                                           house gases in the atmosphere, affects global temperatures and climate patterns.
+
+                                         2 Change in Biosphere Integrity
+                                         	The decline in the diversity, extent, and health of living organisms and eco-
+                                           systems affects the biosphere’s ability to co-regulate the state of the Planet
+                                           by impacting the energy balance and chemical cycles on Earth.
+
+                                         3 Land System Change
+                                         	The transformation of natural landscapes, such as through deforestation and
+                                           urbanization, diminishes ecological functions like carbon sequestration, mois-
+                                           ture recycling, and habitats for wildlife, all crucial for Earth system health.
+
+                                         4 Freshwater Change
+                                         	The alteration of freshwater cycles, including rivers and soil moisture, leads
+                                           to impacts on natural functions such as carbon sequestration and biodiver-
+                                           sity, and potential shifts in future precipitation levels.
+
+                                         5 Modification of Biogeochemical Flows
+                                         	The disruption of natural nutrient cycles, such as nitrogen and phosphorus,
+                                           affects land biodiversity and water quality, potentially triggering dead zones
+                                           in freshwater and marine systems.
+
+                                         6 Ocean Acidification
+                                         	Changes in ocean acidification, impacting marine biodiversity and the
+                                           ocean’s capacity to regulate climate.
+
+                                         7 	Increase in Atmospheric Aerosol Loading
+                                         	The rise in airborne particles from human activities or natural sources influ-
+                                             ences the climate by altering temperature and precipitation patterns.
+
+                                         8 Stratospheric Ozone Depletion
+                                         	The thinning of the ozone layer in the upper atmosphere, primarily due to
+                                           human-made chemicals, increases harmful UV radiation that can reach
+                                           Earth’s surface.
+
+                                         9 Introduction of Novel Entities
+                                         	The introduction and accumulation of human-made substances, such as
+                                           plastics and synthetic chemicals, along with the mobilization of naturally
+                                           occurring elements, can disrupt important Earth system processes and pose
+                                           risks of permanent damage to life in the biosphere.
+
+                                         For more detailed information on each PB, please refer to their respective
+                                         Information Sheets included later in this report (CH. 5) .
+
+
+
+16                                                                                     PBSCIENCE | PLANETARY HEALTH CHECK 2026
+HEALTH OF THE PLANET   DIAGNOSING EARTH    IMPACTS & RISKS   SPOTLIGHTS    INFO SHEETS   SOLUTIONS & OUTLOOK    TABLES & REFS
+
+
+
+
+1.4   	Planetary Health Check 2026 at a Glance
+
+              Seven out of the nine Planetary Boundaries (PBs)         • Land System Change:
+              have been breached, indicating significant environ-      	The globally remaining forest areas for all three
+              mental stress and potential for irreversible changes       biomes (tropical, boreal and temperate) have
+              (● FIGS. 3 & 4) . These boundaries include:                fallen below the safe levels.
+
+              • Climate Change:                                        • Freshwater Change:
+              	Both the atmospheric concentration of CO2 as           	Human-induced disturbances of both blue (refer-
+                well as the total anthropogenic radiative forcing        ring to water in lakes, rivers and reservoirs) and
+                at the top of the atmosphere have exceeded their         green water (water in soil available to plants)
+                safe levels.                                             flows have exceeded the safe level.
+
+              • Change in Biosphere Integrity:                         • Modification of Biogeochemical Flows:
+              	Both the loss in genetic diversity as well as in       	Both the global phosphorus flow into the ocean
+                the functional integrity of the biosphere have           as well as the industrial fixation of nitrogen (the
+                exceeded their safe levels.                              extraction of nitrogen from the atmosphere) are
+                                                                         disrupting the corresponding nutrient cycles
+                                                                         beyond the safe level.
+
+       Info Box 1
+
+
+
+
+  Planetary Boundaries Diagrams
+
+  The current state of each control variable is visual-          The RED to PURPLE zone illustrates a high-risk
+  ized by the length of the wedge in the diagram, show-          situation, for example a high probability of destabi-
+  ing whether it is within the Safe Operating Space or           lizing the Earth system due to a very strong bound-
+  beyond its PB (indicating PB transgression). Key visual        ary transgression.
+  markers are the PB (dark green circle) and the High-
+  Risk Line (thin orange line).                                  The potential damage resulting from such a trans-
+                                                                 gression involves losing a Holocene-like Earth sys-
+  The    GREEN area represents the Safe Operating                tem state or substantially eroding Earth system resil-
+  Space that provides a high chance of keeping the               ience, potentially causing regional to global regime
+  respective boundary process in a healthy state that            shifts or crossing tipping points (SEE CH. 3.2) . Even if
+  can support good, livable conditions on Earth – as             the crossing of tipping points can be prevented, PB
+  long as the control variable’s status stays within the         transgressions may destabilize Earth’s life-support
+  PB (dark green circle).                                        systems, undermining their functions across regional
+                                                                 to global scales.
+  To account for the degree of transgression (the risk
+  level) along with uncertainties arising from limita-           For some PB processes, the Zone of Increasing Risk has
+  tions in data availability, model capabilities and cur-        either not been quantitatively defined (Introduction
+  rent understanding of Earth system processes, the              of Novel Entities), or current values remain uncer-
+  range beyond the PB is split into two zones:                   tain (Change in Biosphere Integrity). To emphasize
+                                                                 this uncertainty, the outer edges of the correspond-
+  The YELLOW to ORANGE zone indicates a zone of                  ing wedges are blurred. Nevertheless, existing knowl-
+  increasing risk, where the respective boundary in ques-        edge is sufficient to place the current values of these
+  tion has been surpassed, but the current status of the         control variables for Introduction of Novel Entities and
+                                                                                                                        10
+  control variable has not yet reached the High-Risk Zone.       Change in Biosphere Integrity in the High-Risk Zone.
+  Specifically, the likelihood for damage increases as the
+  boundary transgression continues, but it is not yet pos-
+  sible to give a precise description of this increasing risk.
+
+
+
+
+PBSCIENCE | PLANETARY HEALTH CHECK 2026                                                                                  17
+PLANETARY HEALTH CHECK 2026 AT A GLANCE
+
+
+
+
+· Introduction of Novel Entities:                                  The 2026 Planetary Boundaries and
+	The amount of human-made substances that are                     Planetary Health Check diagrams
+  released into the environment without adequate
+  testing is above the safe level.                                 Since the framework was first introduced, the iconic
+                                                                   Planetary Boundaries graphic (often called ‘radar
+· Ocean Acidification:                                             plot’ or ‘spider diagram’) has been used to show the
+	The world’s oceans are acidifying to an unsafe                   status of Planet Earth (● FIG. 3) . By rearranging the
+  degree. After recent data and methodological                     Planetary Boundaries diagram into a collection of
+  updates, we assess for the first time that the                   bar charts resembling a blood test result, the offi-
+  Ocean Acidification boundary has been trans-                     cial Planetary Health Check Diagram (● FIG. 4) opens
+  gressed.                                                         the possibility to include more details, and further
+                                                                   indicators of concern. Extending its list of variables
+The two remaining PBs that are not transgressed are:               is in the scope of future Planetary Health Checks.
+                                                                   The dynamic PHC symbol (● FIG. 5) is a summary of
+· Increase in Atmospheric Aerosol Loading:                         this diagram, in the form of a box plot. How to read
+	The difference in atmospheric aerosol loading                    the diagrams is explained in Info Box 1.
+  between the two hemispheres of the Earth is
+  within the Safe Operating Space.
+
+· Stratospheric Ozone Depletion:
+	The current total amount of stratospheric ozone
+  is within the Safe Operating Space, but values are
+                         th
+  still below the mid-20 century levels.
+
+
+
+
+  FIGURE 3: The iconic Planetary Boundaries (PBs) diagram visually represents the current status of the nine PB processes that regulate our planet’s
+health. Each process is quantified by one or more control variables based on observational data, model simulations and expert opinions.
+
+
+
+
+18                                                                                                  PBSCIENCE | PLANETARY HEALTH CHECK 2026
+

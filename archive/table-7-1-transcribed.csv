@@ -1,0 +1,30 @@
+process,control_variable,unit,worse_when,assessment,current_value,reference_value,boundary_value,high_risk_value,proposed
+Climate Change,Atmospheric CO2 concentration,ppm,higher,PHC 2026,426,280,350,450,false
+Climate Change,Atmospheric CO2 concentration,ppm,higher,Richardson et al. 2023,417,280,350,450,false
+Climate Change,Total anthropogenic radiative forcing at top of atmosphere,W/m2,higher,PHC 2026,3.10,0,1,1.5,false
+Climate Change,Total anthropogenic radiative forcing at top of atmosphere,W/m2,higher,Richardson et al. 2023,2.91,0,1,1.5,false
+Change in Biosphere Integrity,Genetic diversity: extinctions per million species-years,E/MSY,higher,PHC 2026,100-1000,1,<10,100,false
+Change in Biosphere Integrity,Genetic diversity: extinctions per million species-years,E/MSY,higher,Richardson et al. 2023,>100,1,<10,100,false
+Change in Biosphere Integrity,Functional integrity: energy removed from ecosystems (HANPP as % of pre-industrial NPP),%,higher,PHC 2026,21-30,0,<10,20,false
+Change in Biosphere Integrity,Functional integrity: energy removed from ecosystems (HANPP as % of pre-industrial NPP),%,higher,Richardson et al. 2023,30,1.9,<10,20,false
+Land System Change,Area of forested land as % of original forest cover,%,lower,PHC 2026,64,100,78,54,false
+Land System Change,Area of forested land as % of original forest cover,%,lower,Richardson et al. 2023,60,100,75,54,false
+Freshwater Change,Blue water: human-induced disturbance of river discharge,%,higher,PHC 2026,22.6,10.3,12.9,50.0,false
+Freshwater Change,Blue water: human-induced disturbance of river discharge,%,higher,Richardson et al. 2023,18.2,9.4,10.2,50.0,false
+Freshwater Change,Green water: human-induced disturbance of soil moisture,%,higher,PHC 2026,22.0,9.8,12.4,50.0,false
+Freshwater Change,Green water: human-induced disturbance of soil moisture,%,higher,Richardson et al. 2023,15.8,9.8,11.1,50.0,false
+Modification of Biogeochemical Flows,Global: phosphorus flow from freshwater systems into the ocean,Tg P/year,higher,PHC 2026,4.4,0,11,100,false
+Modification of Biogeochemical Flows,Global: phosphorus flow from freshwater systems into the ocean,Tg P/year,higher,Richardson et al. 2023,22.6,0,11,100,false
+Modification of Biogeochemical Flows,Regional: application of mined phosphorus to cropland,Tg P/year,higher,PHC 2026,18.2,0,6.2,11.2,false
+Modification of Biogeochemical Flows,Regional: application of mined phosphorus to cropland,Tg P/year,higher,Richardson et al. 2023,17.5,0,6.2,11.2,false
+Modification of Biogeochemical Flows,Intentional nitrogen fixation in agriculture,Tg N/year,higher,PHC 2026,165,0,62,82,false
+Modification of Biogeochemical Flows,Intentional nitrogen fixation in agriculture,Tg N/year,higher,Richardson et al. 2023,190,0,62,82,false
+Ocean Acidification,Global mean saturation state of aragonite in surface seawater,omega,lower,PHC 2026,2.85,3.57,2.86,2.50,false
+Ocean Acidification,Global mean saturation state of aragonite in surface seawater,omega,lower,Richardson et al. 2023,2.81,3.44,2.75,2.41,false
+Increase in Atmospheric Aerosol Loading,Interhemispheric difference in aerosol optical depth,AOD,higher,PHC 2026,0.07,0.04,0.1,0.25,false
+Increase in Atmospheric Aerosol Loading,Interhemispheric difference in aerosol optical depth,AOD,higher,Richardson et al. 2023,0.076,0.03,0.1,0.25,false
+Stratospheric Ozone Depletion,Stratospheric ozone concentration (global average),DU,lower,PHC 2026,285.7,292,277,263,false
+Stratospheric Ozone Depletion,Stratospheric ozone concentration (global average),DU,lower,Richardson et al. 2023,284.6,290,276,261,false
+Introduction of Novel Entities,Percentage of synthetic chemicals released without adequate safety testing,%,higher,PHC 2026,>0,0,0,,false
+Introduction of Novel Entities,Percentage of synthetic chemicals released without adequate safety testing,%,higher,Richardson et al. 2023,>0,0,0,,false
+Increase in Atmospheric Aerosol Loading,Regional: aerosol optical depth over South Asia,AOD,higher,PHC 2026,0.32,,0.25,0.5,true

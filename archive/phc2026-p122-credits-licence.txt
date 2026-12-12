@@ -1,0 +1,62 @@
+ACKNOWLEDGEMENTS
+
+
+
+
+EDITORS: Niklas Kitzmann, Boris Sakschewski, Levke Caesar,
+and Johan Rockström
+
+ AUTHORS: Levke Caesar*, Boris Sakschewski*, Lauren Seaby Andersen,
+Yuge Bai, Govindaswamy Bala, Nina Bednarsek, Tim Beringer, Arthur
+Beusen, Maik Billing, Benjamin Leon Bodirsky, Svetlana Botsyun, ­Johanna
+Braun, Denise Breitburg, Heindriken Dahlmann, Fabrice DeClerck,
+­Donovan P. Dennis, Miriam L. Diamond, Jonathan F. Donges, Xinyu Dou,
+ Sam Dupont, Shivani Ehrenfeucht, Axel E. Eriksson, Simon Fahrländer,
+ Ingo Fetzer, Helen S. Findlay, Daniel J. Ford, Thomas Frölicher, Véronique
+ Garçon, Jacob Geersen, Dieter Gerten, Nicolas Gruber, Tim Heckmann,
+ Willem Huiskamp, Annika Jahnke, Samantha Joye, Jonas Kaiser, Niklas
+ H. Kitzmann, Dana Kühnel, Nicole C. Laureanti, Chaohui Li, Zhu Liu, Sina
+ Loriani, Josef Ludescher, Sabine Mathesius, Nele Matz-Lück, Jens Daniel
+ Müller, Nicholas J. Murray, Clara Nicolai, Friederike Otto, Alex Pielaet,
+ Dimitry Pokhotelov, Kasra Rafiezadeh Shahi, Emmanuel Raju, Karoline
+ Ramin, Lukas Röhrich, Masoud Rostami, Christian Schmidt, Anna Shalin,
+ Jamie D. Shutler, Norman J. Steinert, Fabian Stenzel, Heicko Stuckas,
+ Luisa Teixeira, Thejna Tharammal, Liad Ben Uri, Vili Virkki, Zhanyun Wang,
+ Katrin Wendt-Potthoff, Johan Rockström
+ *equal contributors to this work and designated as co-first authors
+
+ REVIEWERS: Felicitas Beier, Patrick Beukema, Svetlana Botsyun, Michael
+Crawford, Jonathan Donges, Georg Feulner, Fred Hattermann, Jakob
+Harteg, Sophie Hebden, Andrew Howe, Michael McLachlan, Dimitry
+­Pokhotelov, Hadrien Sablon, Ted Schmitt, Delphine Tardif, Stephen Wirth
+
+ART & FIGURES: GLOBAÏA
+LAYOUT DESIGN: neon-bold.de
+
+
+SPECIAL THANKS go to all supporters of PBScience, including those who
+have provided financial contributions, in-kind support, and other re-
+sources that enable us to carry out our research and produce this report.
+We would also like to thank all those who contributed in various other
+ways to the success of this report. Thanks also to Katherine Richardson,
+Miriam Sinnhuber and Gunter Stober for helpful scientific input, as well
+as Lotta Bergfeld, Reinhild Costa, Özge Kart Tokmak, Bruce Phillips, and
+Hannes Rauhe for editorial and organizational support. We gratefully
+acknowledge Mattias Klum for generously allowing the use of his photo­
+graphs (6, 10, 40, 54, 102, 106 and the front inner cover) in this report at
+no charge. This work is licensed under a CC BY 4.0 license unless other­
+wise credited.
+
+DOI: 10.48485/pik.2026.25
+
+Portions of this work were facilitated by the use of AI-based tools, which
+supported literature synthesis and text drafting. All outputs were critically
+reviewed and revised by the authors to ensure accuracy and integrity.
+
+CONTACT: pbscience@pik-potsdam.de
+
+
+
+
+120                                                                             PBSCIENCE | PLANETARY HEALTH CHECK 2026
+

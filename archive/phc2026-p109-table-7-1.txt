@@ -1,0 +1,106 @@
+HEALTH OF THE PLANET         DIAGNOSING EARTH           IMPACTS & RISKS    SPOTLIGHTS          INFO SHEETS        SOLUTIONS & OUTLOOK          TABLES & REFS
+
+
+
+
+7.1        Latest Planetary Boundaries assessments in numbers
+
+This table lists the Earth system processes, descriptions of the control          Threshold, marked by an orange circle in ● FIG. 3, indicating the zone
+variables, the current values of those control variables (as of 2026 or           with a high probability of destabilizing the Earth system. For a more de-
+the latest documented year), and their reference values (Holocene‑like,           tailed explanation of PB processes, their control variables, and the cur-
+pre‑industrial, or alternative baseline; see PB Info Sheets (CH. 5) for the       rent state, please refer to the PB Info Sheets (CH. 5). For comparison, we
+specific period used). The table also includes the value of the respecti-         present the results of the latest PB assessment within the 2026 Plane-
+ve Planetary Boundary (PB), indicated as a dark green circle in ● FIG. 3,         tary Health Check (PHC) alongside the most recent PB assessment from
+which delineates the Safe Operating Space, as well as the High‑Risk               ­Richardson et al. (2023).10
+
+
+
+                                                   CURRENT VALUE
+               ASSESSMENT                                                     REFERENCE VALUE                    PB VALUE            HIGH-RISK VALUE
+                                                       OF CV
+
+                                                              Richard-                     Richard-                   Richard-                    Richard-
+                                                   PHC                            PHC                        PHC                        PHC
+      Boundary         Control Variable                       son et al.                   son et al.                 son et al.                  son et al.
+                                                   2026                           2026                       2026                       2026
+                                                               (2023)                       (2023)                     (2023)                      (2023)
+
+                     Atmospheric CO₂ con-
+ Climate Change                                  426 ppm      417 ppm         280 ppm      280 ppm       350 ppm      350 ppm       450 ppm       450 ppm
+                     centration (ppm CO₂)
+
+                     Total anthropogenic
+                     radiative forcing at top-   3.10 W/m²    +2.91 W/m²      0 W/m²       0 W/m²        +1 W/m²      +1 W/m²       +1.5 W/m²     +1.5 W/m²
+                     of-atmosphere (W/m²)
+
+ Change in Bio-      Extinctions per million     100–1000     >100 E/                                    <10 E/       <10 E/        100 E/        100 E/
+                                                                              1 E/MSY      1 E/MSY
+ sphere Integrity    species years (E/MSY)       E/MSY        MSY                                        MSY          MSY           MSY           MSY
+
+                     Energy removed from
+                                                 21–30%       30%             0%           1.9%          <10%         <10%          20%           20%
+                     ecosystems (HANPP as
+                                                 HANPP        HANPP           HANPP        HANPP         HANPP        HANPP         HANPP         HANPP
+                     % of pre-industrial NPP)
+
+                     Area of forested land
+ Land System
+                     as % of original forest     64%          60%             100%         100%          78%          75%           54%           54%
+ Change
+                     cover
+
+                     Blue water: human-­
+ Freshwater
+                     induced disturbance         22.6%        18.20%          10.3%        9.4%          12.9%        10.2%         50.0%         50.0%
+ Change
+                     of river discharge
+
+                     Green water: human-
+                     induced disturbance         22.0%        15.8%           9.8%         9.8%          12.4%        11.1%         50.0%         50.0%
+                     of soil moisture
+
+ Modification in     Global: P flow from
+                                                 4.4 Tg/      22.6 Tg/        0 Tg/        0 Tg/         11 Tg/       11 Tg/        100 Tg/       100 Tg/
+ Biogeochemical      freshwater systems
+                                                 year         year            year         year          year         year          year          year
+ Flows               into the ocean
+
+                     Regional: Application       18.2 Tg/     17.5 Tg/        0 Tg/        0 Tg/         6.2 Tg/      6.2 Tg/       11.2 Tg/      11.2 Tg/
+                     of mined P to cropland      year         year            year         year          year         year          year          year
+
+                     Intentional N fixation      165 Tg/      190 Tg/         0 Tg/        0 Tg/         62 Tg/       62 Tg/        82 Tg/        82 Tg/
+                     in agriculture              year         year            year         year          year         year          year          year
+
+                     Global mean saturation
+  Ocean
+                     state of aragonite in       2.85         2.81            3.57         3.44          2.86         2.75          2.50          2.41
+ ­A cidification
+                     surface seawater (Ω)
+
+ Increase in         Interhemispheric
+ Atmospheric         difference in Aerosol       0.07         0.076           0.04         0.03          0.1          0.1           0.25          0.25
+ Aerosol Loading     Optical Depth
+
+                     Stratospheric O₃
+ Stratospheric
+                     concentration               285.7        284.6           292          290           277          276           263           261
+ Ozone Depletion
+                     (global average) (DU)
+
+                     Percentage of synthe-
+ Introduction of     tic chemicals released
+                                                 >0           >0              0            0             0            0             —             —
+ Novel Entities      without adequate
+                     safety testing
+
+ Proposed new boundary:
+
+ Increase in         Regional: Aerosol
+ Atmospheric         Optical Depth over          0.32                                                    0.25                       0.5
+ Aerosol Loading     South Asia
+
+
+
+
+PBSCIENCE | PLANETARY HEALTH CHECK 2026                                                                                                                  107
+

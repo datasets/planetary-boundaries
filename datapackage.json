@@ -1,0 +1,250 @@
+{
+  "name": "planetary-boundaries",
+  "title": "Planetary Boundaries: Where Humanity Stands, 2023 and 2026",
+  "description": "The nine planetary boundaries, the limits within which the Earth system stays stable, with the 14 control variables that measure them, in the Planetary Health Check 2026 and in Richardson et al. (2023). Seven of the nine are now crossed, up from six: ocean acidification passed its boundary. Only the ozone layer and aerosols are within safe limits.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "planetary boundaries",
+    "planetary boundaries 2026",
+    "how many planetary boundaries crossed",
+    "planetary health check",
+    "safe operating space",
+    "ocean acidification boundary",
+    "Earth system limits",
+    "Rockström planetary boundaries",
+    "nine planetary boundaries",
+    "biosphere integrity",
+    "nitrogen and phosphorus boundary",
+    "climate change boundary 350 ppm"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Planetary Health Check 2026: \"This work is licensed under a CC BY 4.0 license unless otherwise credited\"",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Caesar, L., Sakschewski, B. et al. (2026), Planetary Health Check 2026: A Scientific Assessment of the State of the Planet, Potsdam Institute for Climate Impact Research (PIK), doi:10.48485/pik.2026.25, Table 7.1",
+      "path": "https://publications.pik-potsdam.de/pubman/item/item_35009/component/file_35022/PlanetaryHealthCheck2026.pdf"
+    },
+    {
+      "title": "Richardson, K. et al. (2023), Earth beyond six of nine planetary boundaries, Science Advances 9, eadh2458 (values as given in PHC 2026 Table 7.1)",
+      "path": "https://doi.org/10.1126/sciadv.adh2458"
+    },
+    {
+      "title": "Planetary Health Check",
+      "path": "https://www.planetaryhealthcheck.org/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "path": "data/control-variables.csv",
+      "name": "control-variables",
+      "title": "Planetary boundary control variables: current, boundary and high-risk values, PHC 2026 and Richardson et al. 2023",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "control_variable",
+          "assessment"
+        ],
+        "fields": [
+          {
+            "name": "process",
+            "type": "string",
+            "description": "Earth-system process (one of the nine Planetary Boundaries)."
+          },
+          {
+            "name": "control_variable",
+            "type": "string",
+            "description": "What is measured, as Table 7.1 of the Planetary Health Check 2026 names it."
+          },
+          {
+            "name": "short_name",
+            "type": "string",
+            "description": "Short label for charts."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Unit of the values."
+          },
+          {
+            "name": "assessment",
+            "type": "string",
+            "description": "PHC 2026 (Planetary Health Check 2026) or Richardson et al. 2023 (Science Advances).",
+            "constraints": {
+              "enum": [
+                "PHC 2026",
+                "Richardson et al. 2023"
+              ]
+            }
+          },
+          {
+            "name": "current_value",
+            "type": "string",
+            "description": "Current value as the report gives it, which may be a range (\"100-1000\") or a bound (\">100\")."
+          },
+          {
+            "name": "current_low",
+            "type": "number",
+            "description": "Lower end of the current value (blank for \"<x\")."
+          },
+          {
+            "name": "current_high",
+            "type": "number",
+            "description": "Upper end of the current value (blank for \">x\")."
+          },
+          {
+            "name": "reference_value",
+            "type": "string",
+            "description": "Holocene-like, pre-industrial or other baseline value."
+          },
+          {
+            "name": "boundary_value",
+            "type": "string",
+            "description": "The Planetary Boundary: the edge of the Safe Operating Space."
+          },
+          {
+            "name": "high_risk_value",
+            "type": "string",
+            "description": "Where the High-Risk Zone begins (blank where none is set)."
+          },
+          {
+            "name": "worse_when",
+            "type": "string",
+            "description": "Whether higher or lower values mean more human pressure.",
+            "constraints": {
+              "enum": [
+                "higher",
+                "lower"
+              ]
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Computed from the values: safe operating space, zone of increasing risk (past the boundary), high-risk zone (at or past the high-risk value), or beyond boundary where no high-risk value is set."
+          },
+          {
+            "name": "pressure_vs_boundary",
+            "type": "number",
+            "description": "DataHub's summary: how far the current value is from the reference value, as a multiple of the boundary's distance from it (1 = at the boundary, 2 = twice as far). Uses the least bad end of a range; blank where it cannot be computed."
+          },
+          {
+            "name": "proposed",
+            "type": "boolean",
+            "description": "true for the proposed regional aerosol boundary for South Asia, which is not part of the formal assessment."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/boundaries.csv",
+      "name": "boundaries",
+      "title": "The nine planetary boundaries: transgressed or within, 2023 and 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "process"
+        ],
+        "fields": [
+          {
+            "name": "process",
+            "type": "string",
+            "description": "Earth-system process."
+          },
+          {
+            "name": "status_2023",
+            "type": "string",
+            "description": "transgressed if any of its control variables is past the boundary in Richardson et al. 2023, else within.",
+            "constraints": {
+              "enum": [
+                "transgressed",
+                "within"
+              ]
+            }
+          },
+          {
+            "name": "status_2026",
+            "type": "string",
+            "description": "The same for the Planetary Health Check 2026.",
+            "constraints": {
+              "enum": [
+                "transgressed",
+                "within"
+              ]
+            }
+          },
+          {
+            "name": "control_variables",
+            "type": "integer",
+            "description": "Number of control variables for the process in the 2026 table."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "pressure",
+      "title": "Seven of nine planetary boundaries are now crossed",
+      "description": "How far each measure is from its pre-industrial or Holocene level, as a multiple of the safe boundary (1 = at the boundary; past 1 = boundary crossed), Planetary Health Check 2026. River and soil-water disturbance are nearly five times the safe level, CO2 twice; ozone and aerosols are within. The extinction rate (at least 11 times) is off the scale; untested synthetic chemicals have no number.",
+      "resourceName": "control-variables",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 190,
+        "x": {
+          "grid": true,
+          "domain": [
+            0,
+            6
+          ],
+          "label": "Human pressure as a multiple of the safe boundary"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "pressure_vs_boundary",
+            "y": "short_name",
+            "fill": "#b45309",
+            "sort": "pressure_vs_boundary",
+            "filter": [
+              {
+                "field": "assessment",
+                "eq": "PHC 2026"
+              },
+              {
+                "field": "pressure_vs_boundary",
+                "lte": 6
+              }
+            ]
+          },
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "x": 1
+              }
+            ],
+            "x": "x",
+            "stroke": "#111827",
+            "strokeDasharray": "4,3"
+          }
+        ]
+      }
+    }
+  ]
+}
