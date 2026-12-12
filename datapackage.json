@@ -1,7 +1,7 @@
 {
   "name": "planetary-boundaries",
   "title": "Planetary Boundaries: Where Humanity Stands, 2023 and 2026",
-  "description": "The nine planetary boundaries, the limits within which the Earth system stays stable, with the 14 control variables that measure them, in the Planetary Health Check 2026 and in Richardson et al. (2023). Seven of the nine are now crossed, up from six: ocean acidification passed its boundary. Only the ozone layer and aerosols are within safe limits.",
+  "description": "The nine planetary boundaries, the limits within which the Earth system stays stable, with the 14 control variables that measure them, in the Planetary Health Check 2026 and in Richardson et al. (2023). Seven of the nine are now classified as crossed, up from six: the 2026 assessment adds ocean acidification. Only the ozone layer and aerosols are within safe limits.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -136,7 +136,7 @@
           {
             "name": "pressure_vs_boundary",
             "type": "number",
-            "description": "DataHub's summary: how far the current value is from the reference value, as a multiple of the boundary's distance from it (1 = at the boundary, 2 = twice as far). Uses the least bad end of a range; blank where it cannot be computed."
+            "description": "DataHub's summary: the current value's departure from the reference baseline as a multiple of the departure the boundary allows (1 = at the boundary, 2 = twice as far). Uses the least bad end of a range; blank where it cannot be computed. Not a measure of comparable risk."
           },
           {
             "name": "proposed",
@@ -197,7 +197,7 @@
     {
       "name": "pressure",
       "title": "Seven of nine planetary boundaries are now crossed",
-      "description": "How far each measure is from its pre-industrial or Holocene level, as a multiple of the safe boundary (1 = at the boundary; past 1 = boundary crossed), Planetary Health Check 2026. River and soil-water disturbance are nearly five times the safe level, CO2 twice; ozone and aerosols are within. The extinction rate (at least 11 times) is off the scale; untested synthetic chemicals have no number.",
+      "description": "Each measure's departure from its reference baseline (pre-industrial, Holocene or other) as a multiple of the departure its boundary allows: 1 = at the boundary, past 1 = boundary crossed (Planetary Health Check 2026). River and soil-water disturbance are nearly five times past the allowed departure, CO2 about twice; ozone and aerosols are within. The extinction rate (at least 11) is off the scale; untested synthetic chemicals have no number. Equal multiples do not mean equal risk.",
       "resourceName": "control-variables",
       "specType": "plot",
       "spec": {
@@ -209,7 +209,7 @@
             0,
             6
           ],
-          "label": "Human pressure as a multiple of the safe boundary"
+          "label": "Departure from baseline, as a multiple of the safe boundary's"
         },
         "y": {
           "label": null
